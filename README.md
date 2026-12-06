@@ -1,6 +1,6 @@
 # 📡 Daily Developer Pulse — Automated Ecosystem Intelligence
 
-[![Daily Automation](https://github.com/rahaman1721/daily-developer-pulse/actions/workflows/daily-digest.yml/badge.svg)](https://github.com/rahaman1721/daily-developer-pulse/actions/workflows/daily-digest.yml)
+[![Latest Digest](https://img.shields.io/badge/Latest_Digest-2026--12--06-10B981?style=for-the-badge&logo=githubactions&logoColor=white)](DAILY_DIGEST.md)
 [![Runtime](https://img.shields.io/badge/Runtime-Node.js_20-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org)
 [![Automation](https://img.shields.io/badge/Automation-GitHub_Actions_Cron-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/features/actions)
 [![Status](https://img.shields.io/badge/Status-100%25_Cloud--Native-success?style=for-the-badge)]()
