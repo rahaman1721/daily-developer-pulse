@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/animated-banner.svg" width="100%" alt="Daily Developer Pulse Intelligence" />
+</div>
+
 # 📡 Daily Developer Pulse — Automated Ecosystem Intelligence
 
 [![Latest Digest](https://img.shields.io/badge/Latest_Digest-2026--12--06-10B981?style=for-the-badge&logo=githubactions&logoColor=white)](DAILY_DIGEST.md)
