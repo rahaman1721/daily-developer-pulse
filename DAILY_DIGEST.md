@@ -1,7 +1,7 @@
-# 📡 Daily Developer Pulse — 2026-12-17
+# 📡 Daily Developer Pulse — 2026-12-18
 
 > Automated ecosystem intelligence tracking top open-source projects across **React, TypeScript & AI**.
-> **Last Synchronized:** `2026-12-17 19:03:05 IST` (Automated via GitHub Actions Cron)
+> **Last Synchronized:** `2026-12-18 11:33:56 IST` (Automated via GitHub Actions Cron)
 
 ---
 
@@ -9,11 +9,11 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**rea**](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior d... | ⭐ 5,02,471 | 🍴 1,20,342 | `TypeScript` |
-| [**openui**](https://github.com/thesysdev/openui) | The Open Standard for Generative UI... | ⭐ 24,278 | 🍴 1,613 | `TypeScript` |
-| [**zag**](https://github.com/chakra-ui/zag) | Build your design system in React, Solid, Vue, Svelte or Vanilla. Powered by fin... | ⭐ 5,320 | 🍴 337 | `TypeScript` |
-| [**wasp**](https://github.com/wasp-lang/wasp) | The batteries-included full-stack framework for the AI era. Develop JS/TS web ap... | ⭐ 18,832 | 🍴 1,483 | `TypeScript` |
-| [**ovis**](https://github.com/ovis-sh/ovis) | Your coding agents, on desktop, phone and browser. Chat with Claude Code, Codex ... | ⭐ 2,427 | 🍴 370 | `TypeScript` |
+| [**modeling-app**](https://github.com/KittyCAD/modeling-app) | The Zoo Design Studio app.... | ⭐ 1,384 | 🍴 151 | `TypeScript` |
+| [**taro**](https://github.com/NervJS/taro) | 开放式跨端跨框架解决方案，支持使用 React/Vue 等框架来开发微信/京东/百度/支付宝/字节跳动/ QQ 小程序/H5/React Native 等应用。... | ⭐ 37,783 | 🍴 4,861 | `TypeScript` |
+| [**freeCodeCamp**](https://github.com/freeCodeCamp/freeCodeCamp) | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming,... | ⭐ 4,60,356 | 🍴 46,906 | `TypeScript` |
+| [**assistant-ui**](https://github.com/assistant-ui/assistant-ui) | Typescript/React Library for AI Chat 💬🚀... | ⭐ 13,676 | 🍴 1,408 | `TypeScript` |
+| [**appwrite**](https://github.com/appwrite/appwrite) | The open-source cloud for agents & devs. Including Auth, Databases, Storage, Fun... | ⭐ 59,026 | 🍴 5,933 | `TypeScript` |
 
 ---
 
@@ -21,17 +21,17 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**awesome-mcp-servers**](https://github.com/Sagargupta16/awesome-mcp-servers) | A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and r... | ⭐ 612 | 🍴 747 | `Python` |
-| [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team... | ⭐ 18,659 | 🍴 3,194 | `Python` |
-| [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | The agent that grows with you... | ⭐ 2,73,770 | 🍴 62,486 | `Python` |
-| [**unsloth**](https://github.com/unslothai/unsloth) | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, Deep... | ⭐ 84,425 | 🍴 7,908 | `Python` |
-| [**grad**](https://github.com/Gradiated/grad) | Open-source post-training stack for developers. Train, evaluate and ship task-sp... | ⭐ 1,360 | 🍴 74 | `Python` |
+| [**litellm**](https://github.com/BerriAI/litellm) | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in... | ⭐ 65,253 | 🍴 14,187 | `Python` |
+| [**awesome-mcp-servers**](https://github.com/Sagargupta16/awesome-mcp-servers) | A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and r... | ⭐ 627 | 🍴 771 | `Python` |
+| [**omnigent**](https://github.com/omnigent-ai/omnigent) | Omnigent is an open-source AI agent framework and meta-harness: orchestrate Clau... | ⭐ 11,843 | 🍴 2,026 | `Python` |
+| [**future-agi**](https://github.com/future-agi/future-agi) | Open-source, end-to-end platform for evaluating, observing, and improving LLM an... | ⭐ 3,038 | 🍴 765 | `Python` |
+| [**unsloth**](https://github.com/unslothai/unsloth) | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, Deep... | ⭐ 84,523 | 🍴 7,914 | `Python` |
 
 ---
 
 ## 💡 Daily Engineering Takeaway
 
-**Perceived Performance:** Replace indeterminate spinners with structured milestone meters or skeleton layouts to reduce user abandonment during long-running tasks.
+**Design Tokens:** Semantic color tokens and strict 8pt spacing grids ensure seamless alignment between Figma design handoffs and Tailwind CSS frontend implementations.
 
 ---
 
