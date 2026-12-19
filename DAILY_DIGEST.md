@@ -1,7 +1,7 @@
-# 📡 Daily Developer Pulse — 2026-12-18
+# 📡 Daily Developer Pulse — 2026-12-19
 
 > Automated ecosystem intelligence tracking top open-source projects across **React, TypeScript & AI**.
-> **Last Synchronized:** `2026-12-18 11:33:56 IST` (Automated via GitHub Actions Cron)
+> **Last Synchronized:** `2026-12-19 12:38:37 IST` (Automated via GitHub Actions Cron)
 
 ---
 
@@ -9,11 +9,11 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**modeling-app**](https://github.com/KittyCAD/modeling-app) | The Zoo Design Studio app.... | ⭐ 1,384 | 🍴 151 | `TypeScript` |
-| [**taro**](https://github.com/NervJS/taro) | 开放式跨端跨框架解决方案，支持使用 React/Vue 等框架来开发微信/京东/百度/支付宝/字节跳动/ QQ 小程序/H5/React Native 等应用。... | ⭐ 37,783 | 🍴 4,861 | `TypeScript` |
-| [**freeCodeCamp**](https://github.com/freeCodeCamp/freeCodeCamp) | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming,... | ⭐ 4,60,356 | 🍴 46,906 | `TypeScript` |
-| [**assistant-ui**](https://github.com/assistant-ui/assistant-ui) | Typescript/React Library for AI Chat 💬🚀... | ⭐ 13,676 | 🍴 1,408 | `TypeScript` |
-| [**appwrite**](https://github.com/appwrite/appwrite) | The open-source cloud for agents & devs. Including Auth, Databases, Storage, Fun... | ⭐ 59,026 | 🍴 5,933 | `TypeScript` |
+| [**rea**](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior d... | ⭐ 5,04,179 | 🍴 1,20,572 | `TypeScript` |
+| [**goey-toast**](https://github.com/anl331/goey-toast) | A gooey, morphing toast component built on Sonner with Framer Motion animations... | ⭐ 1,343 | 🍴 60 | `TypeScript` |
+| [**agent-native**](https://github.com/BuilderIO/agent-native) | A framework for building agentic apps... | ⭐ 7,886 | 🍴 744 | `TypeScript` |
+| [**react-hook-form**](https://github.com/react-hook-form/react-hook-form) | 📋 React Hooks for form state management and validation (Web + React Native)... | ⭐ 44,954 | 🍴 2,559 | `TypeScript` |
+| [**mattermost**](https://github.com/mattermost/mattermost) | Mattermost is an open source platform for secure collaboration across the entire... | ⭐ 39,879 | 🍴 9,170 | `TypeScript` |
 
 ---
 
@@ -21,17 +21,17 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**litellm**](https://github.com/BerriAI/litellm) | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in... | ⭐ 65,253 | 🍴 14,187 | `Python` |
-| [**awesome-mcp-servers**](https://github.com/Sagargupta16/awesome-mcp-servers) | A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and r... | ⭐ 627 | 🍴 771 | `Python` |
-| [**omnigent**](https://github.com/omnigent-ai/omnigent) | Omnigent is an open-source AI agent framework and meta-harness: orchestrate Clau... | ⭐ 11,843 | 🍴 2,026 | `Python` |
-| [**future-agi**](https://github.com/future-agi/future-agi) | Open-source, end-to-end platform for evaluating, observing, and improving LLM an... | ⭐ 3,038 | 🍴 765 | `Python` |
-| [**unsloth**](https://github.com/unslothai/unsloth) | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, Deep... | ⭐ 84,523 | 🍴 7,914 | `Python` |
+| [**future-agi**](https://github.com/future-agi/future-agi) | Open-source, end-to-end platform for evaluating, observing, and improving LLM an... | ⭐ 3,122 | 🍴 767 | `Python` |
+| [**Tracely-ai**](https://github.com/Jwuthri/Tracely-ai) | Trace-native CI/CD for AI agents — production failures become regression tests t... | ⭐ 1,117 | 🍴 98 | `Python` |
+| [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | The agent that grows with you... | ⭐ 2,74,352 | 🍴 62,687 | `Python` |
+| [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team... | ⭐ 20,131 | 🍴 3,386 | `Python` |
+| [**ha-mcp**](https://github.com/homeassistant-ai/ha-mcp) | Configure and automate Home Assistant with Claude, ChatGPT, and other AI assista... | ⭐ 8,491 | 🍴 505 | `Python` |
 
 ---
 
 ## 💡 Daily Engineering Takeaway
 
-**Design Tokens:** Semantic color tokens and strict 8pt spacing grids ensure seamless alignment between Figma design handoffs and Tailwind CSS frontend implementations.
+**Clean API Contracts:** Avoid exposing internal database models directly in response bodies. Use structured DTOs (Data Transfer Objects) with versioned endpoints.
 
 ---
 
