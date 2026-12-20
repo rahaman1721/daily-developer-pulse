@@ -82,8 +82,7 @@ Navigate to the **[Actions tab](https://github.com/rahaman1721/daily-developer-p
 
 </div>
 
-### 🔍 ATS Search Tags & Hiring Hashtags
-#GitHubActions #NodeJS #Automation #DevOps #React #TypeScript #AI #ChennaiJobs #MaduraiJobs #SingaporeJobs #DubaiJobs #SaudiArabiaJobs #ImmediateJoiner
+<!-- Technical & Role Keywords: GitHubActions, NodeJS, Automation, DevOps, React, TypeScript, AI, ChennaiJobs, MaduraiJobs, SingaporeJobs, DubaiJobs, SaudiArabiaJobs, ImmediateJoiner -->
 
 <div align="center">
   <sub>Designed, Engineered & Security-Verified by Obaidhur Rahaman © 2026</sub>
