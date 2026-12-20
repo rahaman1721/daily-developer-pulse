@@ -1,7 +1,7 @@
 # 📡 Daily Developer Pulse — 2026-12-20
 
 > Automated ecosystem intelligence tracking top open-source projects across **React, TypeScript & AI**.
-> **Last Synchronized:** `2026-12-20 12:25:08 IST` (Automated via GitHub Actions Cron)
+> **Last Synchronized:** `2026-12-20 15:29:41 IST` (Automated via GitHub Actions Cron)
 
 ---
 
@@ -9,11 +9,11 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**fate**](https://github.com/nkzw-tech/fate) | A modern data client for the web.... | ⭐ 1,227 | 🍴 28 | `TypeScript` |
-| [**kana-dojo**](https://github.com/lingdojo/kana-dojo) | Aesthetic, minimalist platform for learning Japanese inspired by Duolingo and Mo... | ⭐ 4,024 | 🍴 4,188 | `TypeScript` |
-| [**ohmwork**](https://github.com/linjiejim/ohmwork) | 交互式电子电路学堂：用可以动手拨弄的仿真学电路... | ⭐ 1,754 | 🍴 171 | `TypeScript` |
+| [**rea**](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior d... | ⭐ 505,132 | 🍴 120,723 | `TypeScript` |
+| [**OpenTodo**](https://github.com/OpenTodoApp/OpenTodo) | Your tasks, your server. An open-source, local-first task manager you can host y... | ⭐ 1,760 | 🍴 173 | `TypeScript` |
 | [**appwrite**](https://github.com/appwrite/appwrite) | The open-source cloud for agents & devs. Including Auth, Databases, Storage, Fun... | ⭐ 59,100 | 🍴 5,938 | `TypeScript` |
-| [**lowb**](https://github.com/xuliang2024/lowb) | AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT ... | ⭐ 764 | 🍴 90 | `TypeScript` |
+| [**openui**](https://github.com/thesysdev/openui) | The Open Standard for Generative UI... | ⭐ 24,599 | 🍴 1,637 | `TypeScript` |
+| [**Rin**](https://github.com/openRin/Rin) | 🌸Publish faster with an edge-native blog powered by Cloudflare Workers, D1, and... | ⭐ 3,173 | 🍴 2,600 | `TypeScript` |
 
 ---
 
@@ -21,11 +21,11 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | The agent that grows with you... | ⭐ 2,74,658 | 🍴 62,753 | `Python` |
-| [**future-agi**](https://github.com/future-agi/future-agi) | Open-source, end-to-end platform for evaluating, observing, and improving LLM an... | ⭐ 3,510 | 🍴 767 | `Python` |
-| [**litellm**](https://github.com/BerriAI/litellm) | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in... | ⭐ 65,355 | 🍴 14,233 | `Python` |
-| [**mlflow**](https://github.com/mlflow/mlflow) | The open source AI engineering platform for agents, LLMs, and ML models. MLflow ... | ⭐ 29,301 | 🍴 6,764 | `Python` |
-| [**open-swe**](https://github.com/langchain-ai/open-swe) | An Open-Source Asynchronous Coding Agent... | ⭐ 11,338 | 🍴 1,327 | `Python` |
+| [**video-recap-skills**](https://github.com/zenstory-ai/video-recap-skills) | AI 视频解说 Agent 技能包：自动切镜、看画面写解说词、配音混音合成成片，可导出剪映/CapCut 草稿，无需 GPU ｜ Agent skills fo... | ⭐ 703 | 🍴 123 | `Python` |
+| [**future-agi**](https://github.com/future-agi/future-agi) | Open-source, end-to-end platform for evaluating, observing, and improving LLM an... | ⭐ 3,582 | 🍴 767 | `Python` |
+| [**omnigent**](https://github.com/omnigent-ai/omnigent) | Omnigent is an open-source AI agent framework and meta-harness: orchestrate Clau... | ⭐ 11,873 | 🍴 2,034 | `Python` |
+| [**pydantic-ai**](https://github.com/pydantic/pydantic-ai) | How Python does AI. Agents, realtime voice, image generation, embeddings. Every ... | ⭐ 21,811 | 🍴 3,513 | `Python` |
+| [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team... | ⭐ 20,740 | 🍴 3,472 | `Python` |
 
 ---
 
