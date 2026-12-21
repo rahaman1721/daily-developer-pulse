@@ -1,7 +1,7 @@
 # 📡 Daily Developer Pulse — 2026-12-21
 
 > Automated ecosystem intelligence tracking top open-source projects across **React, TypeScript & AI**.
-> **Last Synchronized:** `2026-12-21 13:49:02 IST` (Automated via GitHub Actions Cron)
+> **Last Synchronized:** `2026-12-21 17:09:31 IST` (Automated via GitHub Actions Cron)
 
 ---
 
@@ -9,11 +9,11 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**OpenTodo**](https://github.com/OpenTodoApp/OpenTodo) | Your tasks, your server. An open-source, local-first task manager you can host y... | ⭐ 1,822 | 🍴 179 | `TypeScript` |
-| [**medusa**](https://github.com/medusajs/medusa) | The world's most flexible commerce platform for agents and developers... | ⭐ 37,799 | 🍴 5,649 | `TypeScript` |
-| [**kana-dojo**](https://github.com/lingdojo/kana-dojo) | Aesthetic, minimalist platform for learning Japanese inspired by Duolingo and Mo... | ⭐ 4,035 | 🍴 4,195 | `TypeScript` |
-| [**survey-library**](https://github.com/surveyjs/survey-library) | Open-source JavaScript form library for React, Angular, Vue, and plain JavaScrip... | ⭐ 4,951 | 🍴 944 | `TypeScript` |
-| [**PI-Desktop**](https://github.com/vastsa/PI-Desktop) | Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harnes... | ⭐ 8,665 | 🍴 881 | `TypeScript` |
+| [**react-starter-kit**](https://github.com/kriasoft/react-starter-kit) | Modern React starter kit with Bun, TypeScript, Tailwind CSS, tRPC, Stripe, and C... | ⭐ 23,747 | 🍴 4,193 | `TypeScript` |
+| [**openui**](https://github.com/thesysdev/openui) | The Open Standard for Generative UI... | ⭐ 24,706 | 🍴 1,645 | `TypeScript` |
+| [**remotion**](https://github.com/remotion-dev/remotion) | 🎥      Make videos programmatically with React... | ⭐ 80,666 | 🍴 7,113 | `TypeScript` |
+| [**thesvg**](https://github.com/glincker/thesvg) | The open SVG brand library: 8,100+ brand logos and cloud icons (AWS, Azure, GCP)... | ⭐ 3,511 | 🍴 293 | `TypeScript` |
+| [**kana-dojo**](https://github.com/lingdojo/kana-dojo) | Aesthetic, minimalist platform for learning Japanese inspired by Duolingo and Mo... | ⭐ 4,037 | 🍴 4,197 | `TypeScript` |
 
 ---
 
@@ -21,11 +21,11 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**awesome-llm-apps**](https://github.com/Shubhamsaboo/awesome-llm-apps) | 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.... | ⭐ 148,734 | 🍴 21,952 | `Python` |
-| [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | The agent that grows with you... | ⭐ 275,007 | 🍴 62,873 | `Python` |
-| [**bisheng**](https://github.com/dataelement/bisheng) | BISHENG is an open-source enterprise Agent platform for building, deploying, and... | ⭐ 12,669 | 🍴 2,106 | `Python` |
-| [**future-agi**](https://github.com/future-agi/future-agi) | Open-source, end-to-end platform for evaluating, observing, and improving LLM an... | ⭐ 3,705 | 🍴 769 | `Python` |
-| [**PraisonAI**](https://github.com/MervinPraison/PraisonAI) | Open-source Python framework for AI agent teams. Run them in Telegram, Discord, ... | ⭐ 10,565 | 🍴 1,742 | `Python` |
+| [**litellm**](https://github.com/BerriAI/litellm) | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in... | ⭐ 65,436 | 🍴 14,257 | `Python` |
+| [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | The agent that grows with you... | ⭐ 275,057 | 🍴 62,883 | `Python` |
+| [**openai-agents-python**](https://github.com/openai/openai-agents-python) | A lightweight, powerful framework for multi-agent workflows... | ⭐ 31,448 | 🍴 5,290 | `Python` |
+| [**notte**](https://github.com/nottelabs/notte) | Cloud browser infrastructure and web automation platform for your AI and coding ... | ⭐ 2,141 | 🍴 192 | `Python` |
+| [**auto-ontology**](https://github.com/NVIDIA/auto-ontology) | Auto Ontology is a Python framework for building semantic, graph-based reasoning... | ⭐ 20,706 | 🍴 1,955 | `Python` |
 
 ---
 
