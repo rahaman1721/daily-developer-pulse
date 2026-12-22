@@ -1,7 +1,7 @@
-# 📡 Daily Developer Pulse — 2026-12-21
+# 📡 Daily Developer Pulse — 2026-12-22
 
 > Automated ecosystem intelligence tracking top open-source projects across **React, TypeScript & AI**.
-> **Last Synchronized:** `2026-12-21 17:09:31 IST` (Automated via GitHub Actions Cron)
+> **Last Synchronized:** `2026-12-22 16:45:37 IST` (Automated via GitHub Actions Cron)
 
 ---
 
@@ -9,11 +9,11 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**react-starter-kit**](https://github.com/kriasoft/react-starter-kit) | Modern React starter kit with Bun, TypeScript, Tailwind CSS, tRPC, Stripe, and C... | ⭐ 23,747 | 🍴 4,193 | `TypeScript` |
-| [**openui**](https://github.com/thesysdev/openui) | The Open Standard for Generative UI... | ⭐ 24,706 | 🍴 1,645 | `TypeScript` |
-| [**remotion**](https://github.com/remotion-dev/remotion) | 🎥      Make videos programmatically with React... | ⭐ 80,666 | 🍴 7,113 | `TypeScript` |
-| [**thesvg**](https://github.com/glincker/thesvg) | The open SVG brand library: 8,100+ brand logos and cloud icons (AWS, Azure, GCP)... | ⭐ 3,511 | 🍴 293 | `TypeScript` |
-| [**kana-dojo**](https://github.com/lingdojo/kana-dojo) | Aesthetic, minimalist platform for learning Japanese inspired by Duolingo and Mo... | ⭐ 4,037 | 🍴 4,197 | `TypeScript` |
+| [**nitro-ui**](https://github.com/margelo/nitro-ui) | Build native iOS and Android apps with React and TypeScript.... | ⭐ 1,896 | 🍴 77 | `TypeScript` |
+| [**rea**](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior d... | ⭐ 507,313 | 🍴 120,992 | `TypeScript` |
+| [**formbricks**](https://github.com/formbricks/formbricks) | The Open Source Qualtrics Alternative... | ⭐ 13,432 | 🍴 2,679 | `TypeScript` |
+| [**novu**](https://github.com/novuhq/novu) | The open-source communication infrastructure for agents and products... | ⭐ 40,530 | 🍴 4,605 | `TypeScript` |
+| [**sentry-javascript**](https://github.com/getsentry/sentry-javascript) | Official Sentry SDKs for JavaScript... | ⭐ 8,812 | 🍴 1,905 | `TypeScript` |
 
 ---
 
@@ -21,17 +21,17 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**litellm**](https://github.com/BerriAI/litellm) | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in... | ⭐ 65,436 | 🍴 14,257 | `Python` |
-| [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | The agent that grows with you... | ⭐ 275,057 | 🍴 62,883 | `Python` |
-| [**openai-agents-python**](https://github.com/openai/openai-agents-python) | A lightweight, powerful framework for multi-agent workflows... | ⭐ 31,448 | 🍴 5,290 | `Python` |
-| [**notte**](https://github.com/nottelabs/notte) | Cloud browser infrastructure and web automation platform for your AI and coding ... | ⭐ 2,141 | 🍴 192 | `Python` |
-| [**auto-ontology**](https://github.com/NVIDIA/auto-ontology) | Auto Ontology is a Python framework for building semantic, graph-based reasoning... | ⭐ 20,706 | 🍴 1,955 | `Python` |
+| [**SwanLab**](https://github.com/SwanHubX/SwanLab) | ⚡️SwanLab - an open-source, modern-design AI training tracking and visualization... | ⭐ 4,474 | 🍴 241 | `Python` |
+| [**litellm**](https://github.com/BerriAI/litellm) | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in... | ⭐ 65,504 | 🍴 14,293 | `Python` |
+| [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | The agent that grows with you... | ⭐ 275,349 | 🍴 62,992 | `Python` |
+| [**dify**](https://github.com/langgenius/dify) | Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o... | ⭐ 163,530 | 🍴 25,936 | `Python` |
+| [**future-agi**](https://github.com/future-agi/future-agi) | Open-source, end-to-end platform for evaluating, observing, and improving LLM an... | ⭐ 3,781 | 🍴 771 | `Python` |
 
 ---
 
 ## 💡 Daily Engineering Takeaway
 
-**Offline-First Resilience:** In mobile applications, prefer local caching (SQLite or encrypted LocalStorage) before dispatching network requests to ensure seamless offline UX.
+**Perceived Performance:** Replace indeterminate spinners with structured milestone meters or skeleton layouts to reduce user abandonment during long-running tasks.
 
 ---
 
