@@ -1,7 +1,7 @@
-# 📡 Daily Developer Pulse — 2026-12-22
+# 📡 Daily Developer Pulse — 2026-12-23
 
 > Automated ecosystem intelligence tracking top open-source projects across **React, TypeScript & AI**.
-> **Last Synchronized:** `2026-12-22 16:45:37 IST` (Automated via GitHub Actions Cron)
+> **Last Synchronized:** `2026-12-23 16:49:37 IST` (Automated via GitHub Actions Cron)
 
 ---
 
@@ -9,11 +9,11 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**nitro-ui**](https://github.com/margelo/nitro-ui) | Build native iOS and Android apps with React and TypeScript.... | ⭐ 1,896 | 🍴 77 | `TypeScript` |
-| [**rea**](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior d... | ⭐ 507,313 | 🍴 120,992 | `TypeScript` |
-| [**formbricks**](https://github.com/formbricks/formbricks) | The Open Source Qualtrics Alternative... | ⭐ 13,432 | 🍴 2,679 | `TypeScript` |
-| [**novu**](https://github.com/novuhq/novu) | The open-source communication infrastructure for agents and products... | ⭐ 40,530 | 🍴 4,605 | `TypeScript` |
-| [**sentry-javascript**](https://github.com/getsentry/sentry-javascript) | Official Sentry SDKs for JavaScript... | ⭐ 8,812 | 🍴 1,905 | `TypeScript` |
+| [**rea**](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior d... | ⭐ 508,401 | 🍴 121,121 | `TypeScript` |
+| [**react-cosmos**](https://github.com/react-cosmos/react-cosmos) | Sandbox for developing and testing UI components in isolation... | ⭐ 8,695 | 🍴 381 | `TypeScript` |
+| [**remotion**](https://github.com/remotion-dev/remotion) | 🎥      Make videos programmatically with React... | ⭐ 81,070 | 🍴 7,163 | `TypeScript` |
+| [**plane**](https://github.com/makeplane/plane) | 🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a mod... | ⭐ 64,594 | 🍴 6,802 | `TypeScript` |
+| [**wp-calypso**](https://github.com/Automattic/wp-calypso) | The JavaScript and API powered WordPress.com... | ⭐ 12,670 | 🍴 2,045 | `TypeScript` |
 
 ---
 
@@ -21,17 +21,17 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**SwanLab**](https://github.com/SwanHubX/SwanLab) | ⚡️SwanLab - an open-source, modern-design AI training tracking and visualization... | ⭐ 4,474 | 🍴 241 | `Python` |
-| [**litellm**](https://github.com/BerriAI/litellm) | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in... | ⭐ 65,504 | 🍴 14,293 | `Python` |
-| [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | The agent that grows with you... | ⭐ 275,349 | 🍴 62,992 | `Python` |
-| [**dify**](https://github.com/langgenius/dify) | Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o... | ⭐ 163,530 | 🍴 25,936 | `Python` |
-| [**future-agi**](https://github.com/future-agi/future-agi) | Open-source, end-to-end platform for evaluating, observing, and improving LLM an... | ⭐ 3,781 | 🍴 771 | `Python` |
+| [**LangBot**](https://github.com/langbot-app/LangBot) | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugi... | ⭐ 26,726 | 🍴 2,519 | `Python` |
+| [**dograh**](https://github.com/dograh-hq/dograh) | Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Pr... | ⭐ 6,451 | 🍴 1,693 | `Python` |
+| [**awesome-mcp-servers**](https://github.com/Sagargupta16/awesome-mcp-servers) | A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and r... | ⭐ 805 | 🍴 957 | `Python` |
+| [**pydantic-ai**](https://github.com/pydantic/pydantic-ai) | How Python does AI. Agents, realtime voice, image generation, embeddings. Every ... | ⭐ 21,891 | 🍴 3,571 | `Python` |
+| [**litellm**](https://github.com/BerriAI/litellm) | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in... | ⭐ 65,587 | 🍴 14,329 | `Python` |
 
 ---
 
 ## 💡 Daily Engineering Takeaway
 
-**Perceived Performance:** Replace indeterminate spinners with structured milestone meters or skeleton layouts to reduce user abandonment during long-running tasks.
+**Design Tokens:** Semantic color tokens and strict 8pt spacing grids ensure seamless alignment between Figma design handoffs and Tailwind CSS frontend implementations.
 
 ---
 
