@@ -1,7 +1,7 @@
-# 📡 Daily Developer Pulse — 2026-12-23
+# 📡 Daily Developer Pulse — 2026-12-24
 
 > Automated ecosystem intelligence tracking top open-source projects across **React, TypeScript & AI**.
-> **Last Synchronized:** `2026-12-23 16:49:37 IST` (Automated via GitHub Actions Cron)
+> **Last Synchronized:** `2026-12-24 16:48:57 IST` (Automated via GitHub Actions Cron)
 
 ---
 
@@ -9,11 +9,11 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**rea**](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior d... | ⭐ 508,401 | 🍴 121,121 | `TypeScript` |
-| [**react-cosmos**](https://github.com/react-cosmos/react-cosmos) | Sandbox for developing and testing UI components in isolation... | ⭐ 8,695 | 🍴 381 | `TypeScript` |
-| [**remotion**](https://github.com/remotion-dev/remotion) | 🎥      Make videos programmatically with React... | ⭐ 81,070 | 🍴 7,163 | `TypeScript` |
-| [**plane**](https://github.com/makeplane/plane) | 🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a mod... | ⭐ 64,594 | 🍴 6,802 | `TypeScript` |
-| [**wp-calypso**](https://github.com/Automattic/wp-calypso) | The JavaScript and API powered WordPress.com... | ⭐ 12,670 | 🍴 2,045 | `TypeScript` |
+| [**ovis**](https://github.com/ovis-sh/ovis) | Your coding agents, on desktop, phone and browser. Chat with Claude Code, Codex ... | ⭐ 2,480 | 🍴 382 | `TypeScript` |
+| [**assistant-ui**](https://github.com/assistant-ui/assistant-ui) | Typescript/React Library for AI Chat 💬🚀... | ⭐ 13,755 | 🍴 1,433 | `TypeScript` |
+| [**openui**](https://github.com/thesysdev/openui) | The Open Standard for Generative UI... | ⭐ 25,141 | 🍴 1,656 | `TypeScript` |
+| [**modeling-app**](https://github.com/KittyCAD/modeling-app) | The Zoo Design Studio app.... | ⭐ 1,389 | 🍴 153 | `TypeScript` |
+| [**router**](https://github.com/TanStack/router) | 🤖 A client-first, server-capable, fully type-safe router and full-stack framewo... | ⭐ 15,493 | 🍴 2,014 | `TypeScript` |
 
 ---
 
@@ -21,17 +21,17 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**LangBot**](https://github.com/langbot-app/LangBot) | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugi... | ⭐ 26,726 | 🍴 2,519 | `Python` |
-| [**dograh**](https://github.com/dograh-hq/dograh) | Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Pr... | ⭐ 6,451 | 🍴 1,693 | `Python` |
-| [**awesome-mcp-servers**](https://github.com/Sagargupta16/awesome-mcp-servers) | A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and r... | ⭐ 805 | 🍴 957 | `Python` |
-| [**pydantic-ai**](https://github.com/pydantic/pydantic-ai) | How Python does AI. Agents, realtime voice, image generation, embeddings. Every ... | ⭐ 21,891 | 🍴 3,571 | `Python` |
-| [**litellm**](https://github.com/BerriAI/litellm) | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in... | ⭐ 65,587 | 🍴 14,329 | `Python` |
+| [**future-agi**](https://github.com/future-agi/future-agi) | Open-source, end-to-end platform for evaluating, observing, and improving LLM an... | ⭐ 4,133 | 🍴 776 | `Python` |
+| [**litellm**](https://github.com/BerriAI/litellm) | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in... | ⭐ 65,659 | 🍴 14,357 | `Python` |
+| [**AiSOC**](https://github.com/beenuar/AiSOC) | Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE... | ⭐ 9,506 | 🍴 1,090 | `Python` |
+| [**DeterminFlow**](https://github.com/alikon-art/DeterminFlow) | A production-oriented AI workflow runtime for building, validating, recovering, ... | ⭐ 1,000 | 🍴 154 | `Python` |
+| [**skyvern**](https://github.com/Skyvern-AI/skyvern) | Automate browser based workflows with AI... | ⭐ 23,749 | 🍴 2,288 | `Python` |
 
 ---
 
 ## 💡 Daily Engineering Takeaway
 
-**Design Tokens:** Semantic color tokens and strict 8pt spacing grids ensure seamless alignment between Figma design handoffs and Tailwind CSS frontend implementations.
+**Clean API Contracts:** Avoid exposing internal database models directly in response bodies. Use structured DTOs (Data Transfer Objects) with versioned endpoints.
 
 ---
 
