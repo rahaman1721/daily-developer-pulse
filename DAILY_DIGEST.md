@@ -1,7 +1,7 @@
-# 📡 Daily Developer Pulse — 2026-12-24
+# 📡 Daily Developer Pulse — 2026-12-25
 
 > Automated ecosystem intelligence tracking top open-source projects across **React, TypeScript & AI**.
-> **Last Synchronized:** `2026-12-24 16:48:57 IST` (Automated via GitHub Actions Cron)
+> **Last Synchronized:** `2026-12-25 10:48:29 IST` (Automated via GitHub Actions Cron)
 
 ---
 
@@ -9,11 +9,11 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**ovis**](https://github.com/ovis-sh/ovis) | Your coding agents, on desktop, phone and browser. Chat with Claude Code, Codex ... | ⭐ 2,480 | 🍴 382 | `TypeScript` |
-| [**assistant-ui**](https://github.com/assistant-ui/assistant-ui) | Typescript/React Library for AI Chat 💬🚀... | ⭐ 13,755 | 🍴 1,433 | `TypeScript` |
-| [**openui**](https://github.com/thesysdev/openui) | The Open Standard for Generative UI... | ⭐ 25,141 | 🍴 1,656 | `TypeScript` |
-| [**modeling-app**](https://github.com/KittyCAD/modeling-app) | The Zoo Design Studio app.... | ⭐ 1,389 | 🍴 153 | `TypeScript` |
-| [**router**](https://github.com/TanStack/router) | 🤖 A client-first, server-capable, fully type-safe router and full-stack framewo... | ⭐ 15,493 | 🍴 2,014 | `TypeScript` |
+| [**rea**](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior d... | ⭐ 5,10,104 | 🍴 1,21,344 | `TypeScript` |
+| [**appwrite**](https://github.com/appwrite/appwrite) | The open-source cloud for agents & devs. Including Auth, Databases, Storage, Fun... | ⭐ 59,369 | 🍴 5,942 | `TypeScript` |
+| [**FLUJO**](https://github.com/mario-andreschak/FLUJO) | Multi-Agent + Automation Harness: Graph-based Workflows, MCP, Self-Improving Age... | ⭐ 678 | 🍴 91 | `TypeScript` |
+| [**plate**](https://github.com/udecode/plate) | Rich-text editor with AI and shadcn/ui... | ⭐ 16,748 | 🍴 1,003 | `TypeScript` |
+| [**base-ui**](https://github.com/mui/base-ui) | Unstyled UI components for building accessible web apps and design systems. From... | ⭐ 11,730 | 🍴 698 | `TypeScript` |
 
 ---
 
@@ -21,17 +21,17 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**future-agi**](https://github.com/future-agi/future-agi) | Open-source, end-to-end platform for evaluating, observing, and improving LLM an... | ⭐ 4,133 | 🍴 776 | `Python` |
-| [**litellm**](https://github.com/BerriAI/litellm) | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in... | ⭐ 65,659 | 🍴 14,357 | `Python` |
-| [**AiSOC**](https://github.com/beenuar/AiSOC) | Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE... | ⭐ 9,506 | 🍴 1,090 | `Python` |
-| [**DeterminFlow**](https://github.com/alikon-art/DeterminFlow) | A production-oriented AI workflow runtime for building, validating, recovering, ... | ⭐ 1,000 | 🍴 154 | `Python` |
-| [**skyvern**](https://github.com/Skyvern-AI/skyvern) | Automate browser based workflows with AI... | ⭐ 23,749 | 🍴 2,288 | `Python` |
+| [**unsloth**](https://github.com/unslothai/unsloth) | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, Deep... | ⭐ 85,136 | 🍴 7,991 | `Python` |
+| [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team... | ⭐ 23,671 | 🍴 4,033 | `Python` |
+| [**litellm**](https://github.com/BerriAI/litellm) | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in... | ⭐ 65,829 | 🍴 14,389 | `Python` |
+| [**LangBot**](https://github.com/langbot-app/LangBot) | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugi... | ⭐ 26,960 | 🍴 2,545 | `Python` |
+| [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | The agent that grows with you... | ⭐ 2,76,028 | 🍴 63,311 | `Python` |
 
 ---
 
 ## 💡 Daily Engineering Takeaway
 
-**Clean API Contracts:** Avoid exposing internal database models directly in response bodies. Use structured DTOs (Data Transfer Objects) with versioned endpoints.
+**Architectural Decoupling:** Keep server-side business rules out of client components. Always enforce authorization and schema validation at the API edge.
 
 ---
 
