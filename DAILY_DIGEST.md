@@ -1,7 +1,7 @@
 # 📡 Daily Developer Pulse — 2026-12-25
 
 > Automated ecosystem intelligence tracking top open-source projects across **React, TypeScript & AI**.
-> **Last Synchronized:** `2026-12-25 10:48:29 IST` (Automated via GitHub Actions Cron)
+> **Last Synchronized:** `2026-12-25 16:55:32 IST` (Automated via GitHub Actions Cron)
 
 ---
 
@@ -9,11 +9,11 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**rea**](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior d... | ⭐ 5,10,104 | 🍴 1,21,344 | `TypeScript` |
-| [**appwrite**](https://github.com/appwrite/appwrite) | The open-source cloud for agents & devs. Including Auth, Databases, Storage, Fun... | ⭐ 59,369 | 🍴 5,942 | `TypeScript` |
-| [**FLUJO**](https://github.com/mario-andreschak/FLUJO) | Multi-Agent + Automation Harness: Graph-based Workflows, MCP, Self-Improving Age... | ⭐ 678 | 🍴 91 | `TypeScript` |
-| [**plate**](https://github.com/udecode/plate) | Rich-text editor with AI and shadcn/ui... | ⭐ 16,748 | 🍴 1,003 | `TypeScript` |
-| [**base-ui**](https://github.com/mui/base-ui) | Unstyled UI components for building accessible web apps and design systems. From... | ⭐ 11,730 | 🍴 698 | `TypeScript` |
+| [**dsh-TUI**](https://github.com/ccch1mneyyy/dsh-TUI) | DSH's officially top-recommended TUI plugin — high performance, low overhead, cu... | ⭐ 9,490 | 🍴 455 | `TypeScript` |
+| [**rea**](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior d... | ⭐ 510,353 | 🍴 121,376 | `TypeScript` |
+| [**openui**](https://github.com/thesysdev/openui) | The Open Standard for Generative UI... | ⭐ 25,472 | 🍴 1,675 | `TypeScript` |
+| [**appwrite**](https://github.com/appwrite/appwrite) | The open-source cloud for agents & devs. Including Auth, Databases, Storage, Fun... | ⭐ 59,379 | 🍴 5,944 | `TypeScript` |
+| [**remotion**](https://github.com/remotion-dev/remotion) | 🎥      Make videos programmatically with React... | ⭐ 81,440 | 🍴 7,212 | `TypeScript` |
 
 ---
 
@@ -21,11 +21,11 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**unsloth**](https://github.com/unslothai/unsloth) | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, Deep... | ⭐ 85,136 | 🍴 7,991 | `Python` |
-| [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team... | ⭐ 23,671 | 🍴 4,033 | `Python` |
-| [**litellm**](https://github.com/BerriAI/litellm) | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in... | ⭐ 65,829 | 🍴 14,389 | `Python` |
-| [**LangBot**](https://github.com/langbot-app/LangBot) | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugi... | ⭐ 26,960 | 🍴 2,545 | `Python` |
-| [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | The agent that grows with you... | ⭐ 2,76,028 | 🍴 63,311 | `Python` |
+| [**unsloth**](https://github.com/unslothai/unsloth) | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, Deep... | ⭐ 85,157 | 🍴 7,995 | `Python` |
+| [**future-agi**](https://github.com/future-agi/future-agi) | Open-source, end-to-end platform for evaluating, observing, and improving LLM an... | ⭐ 5,238 | 🍴 786 | `Python` |
+| [**awesome-mcp-servers**](https://github.com/Sagargupta16/awesome-mcp-servers) | A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and r... | ⭐ 895 | 🍴 1,046 | `Python` |
+| [**mlflow**](https://github.com/mlflow/mlflow) | The open source AI engineering platform for agents, LLMs, and ML models. MLflow ... | ⭐ 30,102 | 🍴 6,830 | `Python` |
+| [**OpenUltron**](https://github.com/codeWithNitish01/OpenUltron) | Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let ... | ⭐ 4,083 | 🍴 653 | `Python` |
 
 ---
 
