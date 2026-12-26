@@ -1,7 +1,7 @@
-# 📡 Daily Developer Pulse — 2026-12-25
+# 📡 Daily Developer Pulse — 2026-12-26
 
 > Automated ecosystem intelligence tracking top open-source projects across **React, TypeScript & AI**.
-> **Last Synchronized:** `2026-12-25 16:55:32 IST` (Automated via GitHub Actions Cron)
+> **Last Synchronized:** `2026-12-26 16:23:15 IST` (Automated via GitHub Actions Cron)
 
 ---
 
@@ -9,11 +9,11 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**dsh-TUI**](https://github.com/ccch1mneyyy/dsh-TUI) | DSH's officially top-recommended TUI plugin — high performance, low overhead, cu... | ⭐ 9,490 | 🍴 455 | `TypeScript` |
-| [**rea**](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior d... | ⭐ 510,353 | 🍴 121,376 | `TypeScript` |
-| [**openui**](https://github.com/thesysdev/openui) | The Open Standard for Generative UI... | ⭐ 25,472 | 🍴 1,675 | `TypeScript` |
-| [**appwrite**](https://github.com/appwrite/appwrite) | The open-source cloud for agents & devs. Including Auth, Databases, Storage, Fun... | ⭐ 59,379 | 🍴 5,944 | `TypeScript` |
-| [**remotion**](https://github.com/remotion-dev/remotion) | 🎥      Make videos programmatically with React... | ⭐ 81,440 | 🍴 7,212 | `TypeScript` |
+| [**rea**](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior d... | ⭐ 511,187 | 🍴 121,481 | `TypeScript` |
+| [**dsh-TUI**](https://github.com/ccch1mneyyy/dsh-TUI) | DSH's officially top-recommended TUI plugin — high performance, low overhead, cu... | ⭐ 9,781 | 🍴 481 | `TypeScript` |
+| [**ovis**](https://github.com/ovis-sh/ovis) | Your coding agents, on desktop, phone and browser. Chat with Claude Code, Codex ... | ⭐ 2,493 | 🍴 384 | `TypeScript` |
+| [**beancount-io**](https://github.com/bex-co/beancount-io) | 💰 Double-entry bookkeeping made easy — plain-text accounting for humans and AI ... | ⭐ 2,257 | 🍴 117 | `TypeScript` |
+| [**react-starter-kit**](https://github.com/kriasoft/react-starter-kit) | Full-stack React starter kit for multi-tenant SaaS. TypeScript, Bun, tRPC, Postg... | ⭐ 23,749 | 🍴 4,186 | `TypeScript` |
 
 ---
 
@@ -21,17 +21,17 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**unsloth**](https://github.com/unslothai/unsloth) | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, Deep... | ⭐ 85,157 | 🍴 7,995 | `Python` |
-| [**future-agi**](https://github.com/future-agi/future-agi) | Open-source, end-to-end platform for evaluating, observing, and improving LLM an... | ⭐ 5,238 | 🍴 786 | `Python` |
-| [**awesome-mcp-servers**](https://github.com/Sagargupta16/awesome-mcp-servers) | A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and r... | ⭐ 895 | 🍴 1,046 | `Python` |
-| [**mlflow**](https://github.com/mlflow/mlflow) | The open source AI engineering platform for agents, LLMs, and ML models. MLflow ... | ⭐ 30,102 | 🍴 6,830 | `Python` |
-| [**OpenUltron**](https://github.com/codeWithNitish01/OpenUltron) | Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let ... | ⭐ 4,083 | 🍴 653 | `Python` |
+| [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team... | ⭐ 24,112 | 🍴 4,123 | `Python` |
+| [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | The agent that grows with you... | ⭐ 276,328 | 🍴 63,437 | `Python` |
+| [**mlflow**](https://github.com/mlflow/mlflow) | The open source AI engineering platform for agents, LLMs, and ML models. MLflow ... | ⭐ 30,459 | 🍴 6,856 | `Python` |
+| [**future-agi**](https://github.com/future-agi/future-agi) | Open-source, end-to-end platform for evaluating, observing, and improving LLM an... | ⭐ 6,092 | 🍴 790 | `Python` |
+| [**agentic_security**](https://github.com/msoedov/agentic_security) | Agentic LLM Vulnerability Scanner / AI red teaming kit 🧪... | ⭐ 2,099 | 🍴 429 | `Python` |
 
 ---
 
 ## 💡 Daily Engineering Takeaway
 
-**Architectural Decoupling:** Keep server-side business rules out of client components. Always enforce authorization and schema validation at the API edge.
+**Offline-First Resilience:** In mobile applications, prefer local caching (SQLite or encrypted LocalStorage) before dispatching network requests to ensure seamless offline UX.
 
 ---
 
