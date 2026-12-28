@@ -1,7 +1,7 @@
-# 📡 Daily Developer Pulse — 2026-12-27
+# 📡 Daily Developer Pulse — 2026-12-28
 
 > Automated ecosystem intelligence tracking top open-source projects across **React, TypeScript & AI**.
-> **Last Synchronized:** `2026-12-27 16:31:57 IST` (Automated via GitHub Actions Cron)
+> **Last Synchronized:** `2026-12-28 12:35:11 IST` (Automated via GitHub Actions Cron)
 
 ---
 
@@ -9,11 +9,11 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**rea**](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior d... | ⭐ 512,149 | 🍴 121,588 | `TypeScript` |
-| [**OpenTodo**](https://github.com/OpenTodoApp/OpenTodo) | Your tasks, your server. An open-source, local-first task manager you can host y... | ⭐ 2,075 | 🍴 202 | `TypeScript` |
-| [**dsh-TUI**](https://github.com/ccch1mneyyy/dsh-TUI) | DSH's officially top-recommended TUI plugin — high performance, low overhead, cu... | ⭐ 9,809 | 🍴 482 | `TypeScript` |
-| [**appwrite**](https://github.com/appwrite/appwrite) | The open-source cloud for agents & devs. Including Auth, Databases, Storage, Fun... | ⭐ 59,476 | 🍴 5,948 | `TypeScript` |
-| [**agent-native**](https://github.com/BuilderIO/agent-native) | Apps that adapt to every person... | ⭐ 7,895 | 🍴 751 | `TypeScript` |
+| [**rea**](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior d... | ⭐ 5,13,097 | 🍴 1,21,685 | `TypeScript` |
+| [**agent-native**](https://github.com/BuilderIO/agent-native) | Apps that adapt to every person... | ⭐ 7,898 | 🍴 752 | `TypeScript` |
+| [**twenty**](https://github.com/twentyhq/twenty) | The open alternative to Salesforce, designed for AI.... | ⭐ 62,849 | 🍴 10,594 | `TypeScript` |
+| [**ovis**](https://github.com/ovis-sh/ovis) | Your coding agents, on desktop, phone and browser. Chat with Claude Code, Codex ... | ⭐ 2,501 | 🍴 386 | `TypeScript` |
+| [**PandaTv**](https://github.com/7788dev/PandaTv) | 【PandaTv】 面向 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad 的开源免费看剧影视客户端，支持全... | ⭐ 1,961 | 🍴 183 | `TypeScript` |
 
 ---
 
@@ -21,17 +21,17 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**future-agi**](https://github.com/future-agi/future-agi) | Open-source, end-to-end platform for evaluating, observing, and improving LLM an... | ⭐ 6,764 | 🍴 811 | `Python` |
-| [**AutoGPT**](https://github.com/Significant-Gravitas/AutoGPT) | AutoGPT gives you a team of AI experts for research, content, sales, and operati... | ⭐ 188,759 | 🍴 45,753 | `Python` |
-| [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | The agent that grows with you... | ⭐ 276,558 | 🍴 63,534 | `Python` |
-| [**unsloth**](https://github.com/unslothai/unsloth) | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, Deep... | ⭐ 85,396 | 🍴 8,021 | `Python` |
-| [**omnigent**](https://github.com/omnigent-ai/omnigent) | Omnigent is an open-source AI agent framework and meta-harness: orchestrate Clau... | ⭐ 11,951 | 🍴 2,053 | `Python` |
+| [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | The agent that grows with you... | ⭐ 2,76,755 | 🍴 63,616 | `Python` |
+| [**mlflow**](https://github.com/mlflow/mlflow) | The open source AI engineering platform for agents, LLMs, and ML models. MLflow ... | ⭐ 30,667 | 🍴 6,873 | `Python` |
+| [**future-agi**](https://github.com/future-agi/future-agi) | Open-source, end-to-end platform for evaluating, observing, and improving LLM an... | ⭐ 7,094 | 🍴 820 | `Python` |
+| [**ai-shortVideo-pipeline**](https://github.com/myccarl/ai-shortVideo-pipeline) | Open-source AI short-video factory: one idea in, a finished film out. Arrange ch... | ⭐ 853 | 🍴 185 | `Python` |
+| [**KohakuTerrarium**](https://github.com/Kohaku-Lab/KohakuTerrarium) | A framework for teams of AI agents that live on their own: creatures, terrariums... | ⭐ 573 | 🍴 81 | `Python` |
 
 ---
 
 ## 💡 Daily Engineering Takeaway
 
-**Perceived Performance:** Replace indeterminate spinners with structured milestone meters or skeleton layouts to reduce user abandonment during long-running tasks.
+**Design Tokens:** Semantic color tokens and strict 8pt spacing grids ensure seamless alignment between Figma design handoffs and Tailwind CSS frontend implementations.
 
 ---
 
