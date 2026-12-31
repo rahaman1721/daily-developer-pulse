@@ -1,7 +1,7 @@
-# 📡 Daily Developer Pulse — 2026-12-30
+# 📡 Daily Developer Pulse — 2026-12-31
 
 > Automated ecosystem intelligence tracking top open-source projects across **React, TypeScript & AI**.
-> **Last Synchronized:** `2026-12-30 17:12:19 IST` (Automated via GitHub Actions Cron)
+> **Last Synchronized:** `2026-12-31 17:34:01 IST` (Automated via GitHub Actions Cron)
 
 ---
 
@@ -9,11 +9,11 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**qwerty-learner**](https://github.com/RealKai42/qwerty-learner) | 为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件 / Words learning and English muscle memory training sof... | ⭐ 24,382 | 🍴 2,788 | `TypeScript` |
-| [**rea**](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior d... | ⭐ 516,484 | 🍴 122,148 | `TypeScript` |
-| [**twenty**](https://github.com/twentyhq/twenty) | The open alternative to Salesforce, designed for AI.... | ⭐ 62,954 | 🍴 10,623 | `TypeScript` |
-| [**fate**](https://github.com/nkzw-tech/fate) | A modern data client for the web.... | ⭐ 1,230 | 🍴 28 | `TypeScript` |
-| [**ps5upload**](https://github.com/phantomptr/ps5upload) | Send games, apps and homebrew to a jailbroken PS5, and manage the console from y... | ⭐ 2,226 | 🍴 145 | `TypeScript` |
+| [**modeling-app**](https://github.com/KittyCAD/modeling-app) | The Zoo Design Studio app.... | ⭐ 1,398 | 🍴 153 | `TypeScript` |
+| [**raea**](https://github.com/shinyobjectz/raea) | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D a... | ⭐ 8,978 | 🍴 658 | `TypeScript` |
+| [**kubb**](https://github.com/kubb-labs/kubb) | 🧡 Turn your API spec into type-safe code. Generate TypeScript types, API client... | ⭐ 1,891 | 🍴 154 | `TypeScript` |
+| [**sim**](https://github.com/simstudioai/sim) | Translate company workflows into background agents. 280+ integrations, durable e... | ⭐ 30,403 | 🍴 3,969 | `TypeScript` |
+| [**farm.js**](https://github.com/farming-labs/farm.js) | a full-stack, renderer-agnostic framework for the web and agents, with AOT React... | ⭐ 1,080 | 🍴 32 | `TypeScript` |
 
 ---
 
@@ -21,17 +21,17 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**future-agi**](https://github.com/future-agi/future-agi) | Open-source, end-to-end platform for evaluating, observing, and improving LLM an... | ⭐ 8,008 | 🍴 843 | `Python` |
-| [**litellm**](https://github.com/BerriAI/litellm) | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in... | ⭐ 66,406 | 🍴 14,564 | `Python` |
-| [**pydantic-ai**](https://github.com/pydantic/pydantic-ai) | How Python does AI. Agents, realtime voice, image generation, embeddings. Every ... | ⭐ 22,016 | 🍴 3,665 | `Python` |
-| [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team... | ⭐ 31,245 | 🍴 5,483 | `Python` |
-| [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | The agent that grows with you... | ⭐ 277,857 | 🍴 63,887 | `Python` |
+| [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team... | ⭐ 32,745 | 🍴 5,751 | `Python` |
+| [**unsloth**](https://github.com/unslothai/unsloth) | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, Deep... | ⭐ 86,143 | 🍴 8,090 | `Python` |
+| [**future-agi**](https://github.com/future-agi/future-agi) | Open-source, end-to-end platform for evaluating, observing, and improving LLM an... | ⭐ 8,397 | 🍴 844 | `Python` |
+| [**LangBot**](https://github.com/langbot-app/LangBot) | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugi... | ⭐ 28,227 | 🍴 2,653 | `Python` |
+| [**awesome-mcp-servers**](https://github.com/Sagargupta16/awesome-mcp-servers) | A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and r... | ⭐ 1,207 | 🍴 1,383 | `Python` |
 
 ---
 
 ## 💡 Daily Engineering Takeaway
 
-**Architectural Decoupling:** Keep server-side business rules out of client components. Always enforce authorization and schema validation at the API edge.
+**Offline-First Resilience:** In mobile applications, prefer local caching (SQLite or encrypted LocalStorage) before dispatching network requests to ensure seamless offline UX.
 
 ---
 
