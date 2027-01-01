@@ -1,7 +1,7 @@
-# 📡 Daily Developer Pulse — 2026-12-31
+# 📡 Daily Developer Pulse — 2027-01-01
 
 > Automated ecosystem intelligence tracking top open-source projects across **React, TypeScript & AI**.
-> **Last Synchronized:** `2026-12-31 17:34:01 IST` (Automated via GitHub Actions Cron)
+> **Last Synchronized:** `2027-01-01 17:57:45 IST` (Automated via GitHub Actions Cron)
 
 ---
 
@@ -9,11 +9,11 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**modeling-app**](https://github.com/KittyCAD/modeling-app) | The Zoo Design Studio app.... | ⭐ 1,398 | 🍴 153 | `TypeScript` |
-| [**raea**](https://github.com/shinyobjectz/raea) | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D a... | ⭐ 8,978 | 🍴 658 | `TypeScript` |
-| [**kubb**](https://github.com/kubb-labs/kubb) | 🧡 Turn your API spec into type-safe code. Generate TypeScript types, API client... | ⭐ 1,891 | 🍴 154 | `TypeScript` |
-| [**sim**](https://github.com/simstudioai/sim) | Translate company workflows into background agents. 280+ integrations, durable e... | ⭐ 30,403 | 🍴 3,969 | `TypeScript` |
-| [**farm.js**](https://github.com/farming-labs/farm.js) | a full-stack, renderer-agnostic framework for the web and agents, with AOT React... | ⭐ 1,080 | 🍴 32 | `TypeScript` |
+| [**farm.js**](https://github.com/farming-labs/farm.js) | a full-stack, renderer-agnostic framework for the web and agents, with AOT React... | ⭐ 1,080 | 🍴 33 | `TypeScript` |
+| [**medusa**](https://github.com/medusajs/medusa) | The world's most flexible commerce platform for agents and developers... | ⭐ 37,982 | 🍴 5,696 | `TypeScript` |
+| [**blood-native**](https://github.com/erkamyaman/blood-native) | Build native iOS and Android apps in Blood with Expo. Up to 13× faster than Reac... | ⭐ 762 | 🍴 64 | `TypeScript` |
+| [**ps5upload**](https://github.com/phantomptr/ps5upload) | Send games, apps and homebrew to a jailbroken PS5, and manage the console from y... | ⭐ 2,293 | 🍴 149 | `TypeScript` |
+| [**beancount-io**](https://github.com/bex-co/beancount-io) | 💰 Double-entry bookkeeping made easy — plain-text accounting for humans and AI ... | ⭐ 2,459 | 🍴 128 | `TypeScript` |
 
 ---
 
@@ -21,11 +21,11 @@
 
 | Repository | Description | Stars | Forks | Primary Language |
 |:---|:---|:---|:---|:---|
-| [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team... | ⭐ 32,745 | 🍴 5,751 | `Python` |
-| [**unsloth**](https://github.com/unslothai/unsloth) | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, Deep... | ⭐ 86,143 | 🍴 8,090 | `Python` |
-| [**future-agi**](https://github.com/future-agi/future-agi) | Open-source, end-to-end platform for evaluating, observing, and improving LLM an... | ⭐ 8,397 | 🍴 844 | `Python` |
-| [**LangBot**](https://github.com/langbot-app/LangBot) | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugi... | ⭐ 28,227 | 🍴 2,653 | `Python` |
-| [**awesome-mcp-servers**](https://github.com/Sagargupta16/awesome-mcp-servers) | A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and r... | ⭐ 1,207 | 🍴 1,383 | `Python` |
+| [**unsloth**](https://github.com/unslothai/unsloth) | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, Deep... | ⭐ 86,356 | 🍴 8,113 | `Python` |
+| [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team... | ⭐ 33,555 | 🍴 5,939 | `Python` |
+| [**awesome-mcp-servers**](https://github.com/Sagargupta16/awesome-mcp-servers) | A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and r... | ⭐ 1,253 | 🍴 1,438 | `Python` |
+| [**redcell**](https://github.com/martian56/redcell) | AI red-team platform. Autonomous LLM agents run a penetration test end to end in... | ⭐ 589 | 🍴 221 | `Python` |
+| [**paperless-ngx**](https://github.com/paperless-ngx/paperless-ngx) | A community-supported open-source document management system: scan, index and ar... | ⭐ 50,194 | 🍴 3,639 | `Python` |
 
 ---
 
